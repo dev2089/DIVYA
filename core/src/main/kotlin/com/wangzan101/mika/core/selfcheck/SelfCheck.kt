@@ -197,7 +197,7 @@ data class DeviceFacts(
     companion object {
         const val ARM64 = "arm64-v8a"
         /** 手机操作的最低系统版本(安卓 12)。 */
-        const val MIN_PHONE_SDK = 31
+        const val MIN_PHONE_SDK = 30
         /** 安卓 14 起虚拟屏能有自己的焦点。 */
         const val OWN_FOCUS_SDK = 34
     }
